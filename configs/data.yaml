@@ -1,0 +1,28 @@
+names:
+- cam_nguoc_chieu
+- cam_xe_may
+- han_che_toc_do
+- cam_quay_dau
+- cam_dung
+- cam_do
+- di_thang
+- re_phai
+- phai_di_thang
+- phai_re_phai
+- vong_xuyen
+- tre_em
+- nguoi_di_bo
+- duong_thi_cong
+- ngoat_trai
+- ngoat_phai
+- duong_tron
+nc: 17
+roboflow:
+  license: CC BY 4.0
+  project: vn_traffic_sign_detect_team2_dap391m
+  url: https://universe.roboflow.com/g10ri0us/vn_traffic_sign_detect_team2_dap391m/dataset/2
+  version: 2
+  workspace: g10ri0us
+test: ../test/images
+train: ../train/images
+val: ../valid/images

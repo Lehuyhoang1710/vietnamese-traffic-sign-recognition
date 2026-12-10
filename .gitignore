@@ -1,0 +1,22 @@
+# Datasets & archives
+data/
+dataset/
+*.zip
+*.tar.gz
+
+# Inference outputs & media
+runs/
+outputs/
+*.mp4
+*.avi
+*.mov
+
+# Python & Jupyter caches
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
