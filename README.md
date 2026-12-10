@@ -33,7 +33,7 @@ This repository presents an end-to-end **YOLOv11-based Vietnamese Traffic Sign D
 
 | Real-World Multi-Sign Detection (`YOLOv11`) | 100-Epoch Training & Validation Curves |
 | :---: | :---: |
-| ![Vietnamese Traffic Sign Detection Demo](assets/demo_detection.jpg) | ![Training Curves](assets/training_curves.png) |
+| ![Vietnamese Traffic Sign Detection Demo](assets/demo_detection.png) | ![Training Curves](assets/training_curves.png) |
 | **Scene Inference:** Multi-class bounding box localization and confidence scoring under real Vietnamese road conditions (`conf = 0.25`). | **Training Stability:** Smooth convergence across `box_loss`, `cls_loss`, and `dfl_loss` over 100 epochs, reaching **99.2% mAP@0.5** without overfitting. |
 
 ---
@@ -101,7 +101,7 @@ Qualitative failure inspection on the unseen 800-image test split highlights two
 
 | Failure Mode Visualization | Key Observations & Root Causes |
 | :---: | :--- |
-| ![Error Analysis](assets/error_analysis.jpg) | 1. **Distant / Extreme Small-Scale Signs:** Traffic signs occupying minimal pixel area far down the road occasionally result in missed detections (*False Negatives*) due to limited spatial resolution in deeper feature maps.<br><br>2. **Inter-Class Visual Similarity:** Prohibitory or regulatory signs sharing identical circular red-bordered geometry and similar internal pictograms can experience occasional misclassification under severe motion blur or low illumination. |
+| ![Error Analysis](assets/error_analysis.png) | 1. **Distant / Extreme Small-Scale Signs:** Traffic signs occupying minimal pixel area far down the road occasionally result in missed detections (*False Negatives*) due to limited spatial resolution in deeper feature maps.<br><br>2. **Inter-Class Visual Similarity:** Prohibitory or regulatory signs sharing identical circular red-bordered geometry and similar internal pictograms can experience occasional misclassification under severe motion blur or low illumination. |
 
 *(Full methodology, literature review, and extended visual case studies are documented in [docs/technical_report.pdf](docs/technical_report.pdf).)*
 
